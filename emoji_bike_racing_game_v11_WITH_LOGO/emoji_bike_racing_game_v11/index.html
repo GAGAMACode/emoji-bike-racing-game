@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Emoji Bike Racing</title>
+<link rel="stylesheet" href="style.css">
+  <link rel="icon" href="game_logo.png">
+</head>
+<body>
+
+<audio id="startSound" src="start.mp3"></audio>
+<audio id="pauseSound" src="pause.mp3"></audio>
+<audio id="crashSound" src="crash.mp3"></audio>
+<audio id="boosterSound" src="boster.mp3"></audio>
+<audio id="passSound" src="carpass.mp3"></audio>
+
+<div id="startScreen">
+  <button id="startBtn">START</button>
+</div>
+
+<div id="gameScreen" class="hidden">
+  <div id="topBar">
+    <span id="score">Score: 0</span>
+    <span id="bonus">+0</span>
+    <button id="pauseBtn">⏸</button>
+    <button id="nitroBtn">⚡</button>
+  </div>
+
+  <div id="boosterBar"><div id="boosterFill"></div></div>
+
+  <div id="game">
+    <div class="lane l1"></div>
+    <div class="lane l2"></div>
+    <div class="lane l3"></div>
+    <div class="lane l4"></div>
+    <div id="bike"><img src="rider.png"></div>
+  </div>
+</div>
+
+<script src="game.js"></script>
+
+<!-- Added Controls & High Score UI -->
+<div id="topUI" style="position:fixed;top:10px;left:50%;transform:translateX(-50%);
+color:white;font-size:18px;font-family:Arial;z-index:9999;">
+Score: <span id="score">0</span> | High Score: <span id="highScore">0</span>
+</div>
+
+
+
+
+
+
+
+<!-- Game Logo -->
+<img src="game_logo.png" 
+     style="position:fixed;top:10px;right:10px;width:64px;height:64px;
+     z-index:9999;pointer-events:none;" />
+
+</body>
+</html>

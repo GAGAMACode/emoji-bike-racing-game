@@ -1,0 +1,24 @@
+body{margin:0;background:black;color:white;font-family:Arial;text-align:center}
+#startScreen{height:100vh;display:flex;justify-content:center;align-items:center}
+#startBtn{padding:15px 40px;font-size:24px;border:none;border-radius:30px;color:white;cursor:pointer;
+background:linear-gradient(90deg,cyan,purple);box-shadow:0 0 20px cyan}
+.hidden{display:none}
+#topBar{display:flex;justify-content:space-around;align-items:center;margin:10px}
+#bonus{color:gold;font-weight:bold}
+#pauseBtn,#nitroBtn{font-size:18px;padding:5px 10px;border:none;border-radius:8px;cursor:pointer}
+#boosterBar{width:200px;height:10px;background:#555;margin:5px auto;border-radius:10px}
+#boosterFill{width:100%;height:100%;background:lime;border-radius:10px}
+#game{position:relative;width:260px;height:500px;background:#333;margin:auto;overflow:hidden;border-radius:10px}
+#game.shake{animation:shake .4s}
+@keyframes shake{
+ 0%{transform:translate(0)}
+ 25%{transform:translate(5px,0)}
+ 50%{transform:translate(-5px,0)}
+ 75%{transform:translate(5px,0)}
+ 100%{transform:translate(0)}
+}
+.lane{position:absolute;width:3px;height:100%;background:#aaa;opacity:.4}
+.l1{left:65px}.l2{left:130px}.l3{left:195px}.l4{left:260px}
+#bike{position:absolute;bottom:20px;left:85px;font-size:40px;transition:left .2s}
+#bike img{width:26px;height:26px;border-radius:50%;display:block;margin:auto;margin-top:-10px}
+.enemy{position:absolute;font-size:34px}
